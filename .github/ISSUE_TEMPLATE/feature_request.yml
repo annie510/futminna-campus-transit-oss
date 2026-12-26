@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest an improvement for the campus transit platform
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem does this feature solve?
+      placeholder: Students cannot see which shuttle stops near a hostel.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the feature you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other solutions or workarounds you considered.
+  - type: textarea
+    id: beneficiaries
+    attributes:
+      label: Who benefits?
+      description: Which students or other users would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Examples, mock-ups or links that explain the idea.
